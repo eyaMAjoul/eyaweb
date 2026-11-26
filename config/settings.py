@@ -44,6 +44,7 @@ INSTALLED_APPS = [
      'AccountApp',
 
 ]
+AUTH_USER_MODEL = 'AccountApp.User'
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
